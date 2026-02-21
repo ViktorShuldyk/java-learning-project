@@ -46,8 +46,8 @@ class AppTest {
         assertEquals(200, response.getStatusCode(), "Неверный статус код");
         assertEquals(10, response.jsonPath().getInt("id"), "Неверный id заказа");
         assertEquals(198772, response.jsonPath().getInt("petId"), "Неверный petId");
-        assertEquals(7, response.jsonPath().getInt("quantity"), "Неверный quantity");
-        assertEquals("approved", response.jsonPath().getString("status"), "Неверный Status");
+        assertEquals(7, response.jsonPath().getInt("quantity"), "Неверное количество");
+        assertEquals("approved", response.jsonPath().getString("status"), "Неверный статус");
         assertTrue(response.jsonPath().getBoolean("complete"), "Заказ не завершен");
     }
 }
